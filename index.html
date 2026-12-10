@@ -1,227 +1,1130 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <!-- Required meta tags -->
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-1BmE4kWBq78iYhFldvKuhfTAU6auU8tT94WrHftjDbrCEXSU1oBoqyl2QvZ6jIW3" crossorigin="anonymous" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="author" content="Andi Guntur Mario">
+    <meta name="description"
+        content="Personal portfolio of Andi Guntur Mario, a Web Developer with experience in PHP, Laravel, CodeIgniter, JavaScript, MySQL, and web application development.">
+    <meta name="keywords"
+        content="Andi Guntur Mario, Web Developer, PHP Developer, Laravel Developer, CodeIgniter, JavaScript, MySQL, Portfolio">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0f766e">
 
-    <!-- css -->
-    <link rel="stylesheet" href="style.css" />
-    <!-- end css -->
 
-    <title>Portofolio!</title>
-  </head>
-  <body id="home">
-    <!-- navbar -->
-    <nav class="navbar navbar-expand-lg navbar-dark shadow fixed-top" style="background-color: #075972">
-      <div class="container">
-        <a class="navbar-brand" href="#">Portofolio</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarSupportedContent">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item">
-              <a class="nav-link active" aria-current="page" href="home">Home</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#about">About</a>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#projects">Projects</a>
-            </li>
-            <li class="nav-item dropdown">
-              <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false"> Profil </a>
-              <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
-                <li><a class="dropdown-item" href="#skils">Skils</a></li>
-                <li><a class="dropdown-item" href="#">Contact</a></li>
-              </ul>
-            </li>
-          </ul>
+    <!-- ==========================================
+         2. OPEN GRAPH / SOCIAL MEDIA SEO
+    =========================================== -->
+    <meta property="og:type" content="website">
+    <meta property="og:title"
+        content="Andi Guntur Mario | Web Developer Portfolio">
+    <meta property="og:description"
+        content="Explore my portfolio, projects, skills, and experience in web development.">
+    <meta property="og:image"
+        content="https://your-domain.com/img/og-image.jpg">
+    <meta property="og:url"
+        content="https://your-domain.com/">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title"
+        content="Andi Guntur Mario | Web Developer Portfolio">
+    <meta name="twitter:description"
+        content="Explore my portfolio, projects, skills, and experience in web development.">
+    <meta name="twitter:image"
+        content="https://your-domain.com/img/og-image.jpg">
+
+    <!-- ==========================================
+         3. PAGE TITLE
+    =========================================== -->
+
+    <title>Andi Guntur Mario |Developer</title>
+
+    <!-- ==========================================
+         4. FAVICON
+    =========================================== -->
+
+    <link rel="icon" type="image/png" href="img/favicon.png">
+
+    <!-- ==========================================
+         5. GOOGLE FONT
+    =========================================== -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- ==========================================
+         6. BOOTSTRAP CSS
+    =========================================== -->
+
+    <link
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+
+    <!-- ==========================================
+         7. BOOTSTRAP ICONS
+    =========================================== -->
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- ==========================================
+         8. CUSTOM CSS
+    =========================================== -->
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ==========================================
+         9. STRUCTURED DATA / JSON-LD
+    =========================================== -->
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Andi Guntur Mario",
+        "jobTitle": "Web Developer",
+        "url": "https://your-domain.com/",
+        "email": "mailto:andigunturmario@gmail.com",
+        "sameAs": [
+            "https://www.linkedin.com/in/andigunturmario/"
+        ]
+    }
+    </script>
+
+</head>
+<body>
+    <!-- ==========================================
+         1. NAVBAR
+    =========================================== -->
+
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                Andi<span>.</span>
+            </a>
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">
+                            Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">
+                            About
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#experience">
+                            Experience
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#projects">
+                            Projects
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#skills">
+                            Skills
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">
+                            Contact
+                        </a>
+                    </li>
+                </ul>
+            </div>
         </div>
-      </div>
     </nav>
-    <!-- end navbar -->
 
-    <!-- jumbroton -->
-    <section class="jumbotron text-center">
-      <img src="img/foto.jpg" alt="profil" width="150" class="rounded-circle img-thumbnail" />
-      <h1 class="display-4">Andi Guntur Mario</h1>
-      <p class="lead">BACHELOR'S DEGREE "INFORMATION TECHNOLOGY"</p>
-      <p class="lead fs-7">AGE-23</p>
-      <h3 class="fs-10">Email : andigunturmario@gmail.com</h3>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path fill="#fff" fill-opacity="1" d="M0,32L0,224L288,224L288,128L576,128L576,224L864,224L864,288L1152,288L1152,96L1440,96L1440,320L1152,320L1152,320L864,320L864,320L576,320L576,320L288,320L288,320L0,320L0,320Z"></path>
-      </svg>
+    <!-- ==========================================
+         2. HERO SECTION
+    =========================================== -->
+
+    <section id="home">
+        <div class="container">
+            <div class="row align-items-center">
+                <!-- Hero Text -->
+                <div class="col-lg-7">
+                    <div class="hero-content">
+                        <span class="hero-greeting">
+                            <i class="bi bi-hand-wave"></i>
+                            Hello, Welcome to My Portfolio
+                        </span>
+                        <h1>
+                            Hi, I'm <span>Andi Guntur Mario</span>
+                        </h1>
+                        <p>
+                            I'm a Developer passionate about building
+                            functional, responsive, and user-friendly
+                            web applications. I enjoy learning new
+                            technologies and solving problems through code.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="#projects" class="btn-primary-custom">
+                                <i class="bi bi-code-slash"></i>
+                                View My Projects
+                            </a>
+                            <!-- <a
+                                href="cv/Andi-Guntur-Mario-CV.pdf"
+                                class="btn-outline-custom"
+                                download>
+                                <i class="bi bi-download"></i>
+                                Download CV
+                            </a> -->
+                        </div>
+
+                        <!-- Social Media -->
+                        <div class="hero-social">
+                            <a
+                                href="mailto:andigunturmario@gmail.com"
+                                aria-label="Send Email"
+                                title="Email">
+                                <i class="bi bi-envelope-fill"></i>
+                            </a>
+                            <a
+                                href="https://www.linkedin.com/in/andigunturmario/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="LinkedIn"
+                                title="LinkedIn">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                            <a
+                                href="https://github.com/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="GitHub"
+                                title="GitHub">
+                                <i class="bi bi-github"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hero Profile Image -->
+                <div class="col-lg-5">
+                    <div class="hero-image-wrapper">
+                        <button
+                            type="button"
+                            class="image-preview-btn profile-image-btn"
+                            data-image="img/foto.jpg"
+                            data-title="Andi Guntur Mario"
+                            aria-label="View profile photo">
+                            <img
+                                src="img/foto.jpg"
+                                alt="Andi Guntur Mario - Web Developer"
+                                loading="eager">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
     </section>
-    <!-- end jumbroton -->
 
-    <!-- about -->
+    <!-- ==========================================
+         3. ABOUT SECTION
+    =========================================== -->
+
     <section id="about">
-      <div class="container">
-        <div class="row text-center mb-4">
-          <div class="col">
-            <h2>About Me</h2>
-          </div>
-        </div>
-        <div class="row justify-content-center fs-6 text-center">
-          <div class="col-md-5">
-            <p>
-              I have knowledge and experience in the field of Information Technology, skilled in Data Administration, Database, Programming, Analysis, Web Design & IT Support. Happy to learn new things, disciplined, thorough and quickly
-              adapt to the work environment.
-            </p>
-          </div>
-          <div class="col-md-5">
-            <p>
-              Memiliki pengetahuan dan pengalaman di bidang Teknologi Informasi, berkemampuan dalam bidang Administrasi data, Database, Programming, Analisis, Web design & IT Support. Senang mempelajari hal baru, disiplin, teliti, dan cepat
-              beradaptasi dengan lingkungan pekerjaan.
-            </p>
-          </div>
-        </div>
-      </div>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path fill="#bcebee" fill-opacity="1" d="M0,96L0,160L288,160L288,64L576,64L576,160L864,160L864,64L1152,64L1152,160L1440,160L1440,320L1152,320L1152,320L864,320L864,320L576,320L576,320L288,320L288,320L0,320L0,320Z"></path>
-      </svg>
-    </section>
-    <!-- end about -->
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-subtitle">
+                    Introduction
+                </span>
+                <h2>About Me</h2>
+                <p>
+                    Get to know more about me, my background,
+                    and my interests in technology.
+                </p>
+            </div>
 
-    <!-- projects -->
+            <div class="row g-4">
+                <!-- About Description -->
+                <div class="col-lg-6">
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="bi bi-person"></i>
+                        </div>
+                        <h3>English</h3>
+                        <p>
+                            I have knowledge and experience in the field of
+                            Information Technology, skilled in Data Administration,
+                            Database, Programming, Analysis, Web Design & IT Support.
+
+                            Happy to learn new things, disciplined, thorough and
+                            quickly adapt to the work environment.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- About Interest -->
+
+                <div class="col-lg-6">
+                    <div class="about-card">
+                        <div class="about-icon">
+                            <i class="bi bi-person-check"></i>
+                        </div>
+                        <h3>Bahasa Indonesia</h3>
+                        <p>
+                            Memiliki pengetahuan dan pengalaman di bidang Teknologi
+                            Informasi, berkemampuan dalam bidang Administrasi Data,
+                            Database, Programming, Analisis, Web Design & IT Support.
+
+                            Senang mempelajari hal baru, disiplin, teliti, dan cepat
+                            beradaptasi dengan lingkungan pekerjaan.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         4. EXPERIENCE SECTION
+    =========================================== -->
+
+    <section id="experience">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-subtitle">
+                    My Journey
+                </span>
+                <h2>Work Experience</h2>
+                <p>
+                    My professional experience and involvement
+                    in information technology.
+                </p>
+            </div>
+            <div class="timeline">
+
+                <!-- Experience 1 -->
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="timeline-date">
+                            21 Feb 2024 - 20 Aug 2024
+                        </span>
+                        <h3><i class="bi bi-briefcase-fill"></i> PT Friendship Logistic Line</h3>
+                        <h4>
+                            Programmer
+                        </h4>
+                        <p>
+                            Creating and developing a logistics website application for the company.
+                        </p>
+                        <ul>
+                            <li>
+                                Developing SIK website.
+                            </li>
+                            <li>
+                                Developing FLL website.
+                            </li>
+                            <li>
+                                Developing HRIS website.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+
+                <div class="timeline-item">
+                    <div class="timeline-content">
+                        <span class="timeline-date">
+                            10 May 2022 - 31 Oct 2023
+                        </span>
+                        <h3><i class="bi bi-briefcase-fill"></i> PT Otics Indonesia</h3>
+                        <h4>
+                            IT Support Staff & Programmer.
+                        </h4>
+                        <p>
+                          Developing several websites for the company and assisting with IT support tasks.
+                        </p>
+                        <ul>
+                            <li>
+                                Develop & Add HRIS web features(Leave, Payroll, Notification, Dashboard etc).
+                            </li>
+                            <li>
+                                Create a data visualization website for PCD dpt, Prepare Shiping & Delivery needs.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         5. PROJECTS SECTION
+    =========================================== -->
+
     <section id="projects">
-      <div class="container">
-        <div class="row text-center mb-4">
-          <div class="col">
-            <h3>My Projects</h3>
-          </div>
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-subtitle">
+                    My Work
+                </span>
+                <h2>Featured Projects</h2>
+                <p>
+                    Here are some projects I have worked on.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <!-- PROJECT 1: VILLAGE WEBSITE -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <button
+                            type="button"
+                            class="project-image image-preview-btn"
+                            data-image="img/projects/pro1.jpg"
+                            data-title="Village Website"
+                            aria-label="Preview Village Website">
+                            <img
+                                src="img/projects/pro1.jpg"
+                                alt="Village Website"
+                                loading="lazy">
+                            <span class="zoom-overlay">
+                                <i class="bi bi-zoom-in"></i>
+                            </span>
+                        </button>
+
+                        <div class="project-card-body">
+                            <h3>Village Website</h3>
+                            <p>
+                              Website development for Cipameungpeuk Village,
+                              Sumedang Regency, using OpenSID and CodeIgniter.
+                            </p>
+
+                            <div class="project-tags">
+                                <span class="badge">Internship</span>
+                                <span class="badge">PKL</span>
+                                <span class="badge">Website</span>
+                            </div>
+
+                            <button
+                                type="button"
+                                class="project-detail-btn"
+                                data-bs-toggle="modal"
+                                data-bs-target="#projectDetailModal"
+                                data-project="village">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 2: SEMINAR -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <button
+                            type="button"
+                            class="project-image image-preview-btn"
+                            data-image="img/projects/pro2.jpg"
+                            data-title="Village Website Implementation Seminar"
+                            aria-label="Preview Seminar">
+                            <img
+                                src="img/projects/pro2.jpg"
+                                alt="Village Website Implementation Seminar"
+                                loading="lazy">
+                            <span class="zoom-overlay">
+                                <i class="bi bi-zoom-in"></i>
+                            </span>
+                        </button>
+
+                        <div class="project-card-body">
+                            <h3>Village Website Seminar</h3>
+                            <p>
+                                Documentation of a seminar related
+                                to the implementation of village websites.
+                            </p>
+                            <div class="project-tags">
+                                <span class="badge">Website</span>
+                                <span class="badge">Documentation</span>
+                                <span class="badge">Internship</span>
+                                <span class="badge">Seminar</span>
+                            </div>
+                            <button
+                                type="button"
+                                class="project-detail-btn"
+                                data-bs-toggle="modal"
+                                data-bs-target="#projectDetailModal"
+                                data-project="seminar">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 3: DIGITAL LIBRARY -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <button
+                            type="button"
+                            class="project-image image-preview-btn"
+                            data-image="img/projects/pro3.jpg"
+                            data-title="Digital Library & E-learning"
+                            aria-label="Preview Digital Library">
+                            <img
+                                src="img/projects/pro3.jpg"
+                                alt="Digital Library and E-learning"
+                                loading="lazy">
+                            <span class="zoom-overlay">
+                                <i class="bi bi-zoom-in"></i>
+                            </span>
+                        </button>
+
+                        <div class="project-card-body">
+                            <h3>Digital Library & E-learning</h3>
+                            <p>
+                                A digital library and e-learning
+                                application developed using PHP.
+                            </p>
+
+                            <div class="project-tags">
+                                <span class="badge">Website</span>
+                            </div>
+
+                            <button
+                                type="button"
+                                class="project-detail-btn"
+                                data-bs-toggle="modal"
+                                data-bs-target="#projectDetailModal"
+                                data-project="library">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 4: MARKETPLACE -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <button
+                            type="button"
+                            class="project-image image-preview-btn"
+                            data-image="img/projects/pro4.jpg"
+                            data-title="Electronic Repair Marketplace"
+                            aria-label="Preview Marketplace">
+                            <img
+                                src="img/projects/pro4.jpg"
+                                alt="Electronic Repair Marketplace"
+                                loading="lazy">
+                            <span class="zoom-overlay">
+                                <i class="bi bi-zoom-in"></i>
+                            </span>
+                        </button>
+
+                        <div class="project-card-body">
+                            <h3>Electronic Repair Marketplace</h3>
+                            <p>
+                                A marketplace prototype connecting
+                                users with electronic repair services.
+                            </p>
+                            <div class="project-tags">
+                                <span class="badge">Website</span>
+                            </div>
+                            <button
+                                type="button"
+                                class="project-detail-btn"
+                                data-bs-toggle="modal"
+                                data-bs-target="#projectDetailModal"
+                                data-project="marketplace">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 5: Work 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <button
+                            type="button"
+                            class="project-image image-preview-btn"
+                            data-image="img/projects/pro5.jpg"
+                            data-title="Website HRIS"
+                            aria-label="Preview Website HRIS">
+                            <img
+                                src="img/projects/pro5.jpg"
+                                alt="Website HRIS"
+                                loading="lazy">
+                            <span class="zoom-overlay">
+                                <i class="bi bi-zoom-in"></i>
+                            </span>
+                        </button>
+
+                        <div class="project-card-body">
+                            <h3>Website HRIS</h3>
+                            <p>
+                              Website to manage all administration and company employee data, such as leave attendance, permits, overtime, payroll, etc.
+                            </p>
+                            <div class="project-tags">
+                                <span class="badge">Website</span>
+                                <span class="badge">Work</span>
+                            </div>
+                            <button
+                                type="button"
+                                class="project-detail-btn"
+                                data-bs-toggle="modal"
+                                data-bs-target="#projectDetailModal"
+                                data-project="work1">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 6: Work 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <button
+                            type="button"
+                            class="project-image image-preview-btn"
+                            data-image="img/projects/pro6.jpg"
+                            data-title="Website Data Visualization for PCD"
+                            aria-label="Preview Website Data Visualization for PCD">
+                            <img
+                                src="img/projects/pro6.jpg"
+                                alt="Website Data Visualization for PCD"
+                                loading="lazy">
+                            <span class="zoom-overlay">
+                                <i class="bi bi-zoom-in"></i>
+                            </span>
+                        </button>
+
+                        <div class="project-card-body">
+                            <h3>Website Data Visualization for Dpt. PCD</h3>
+                            <p>
+                              An application designed to display production and delivery data in real time.
+                            </p>
+                            <div class="project-tags">
+                                <span class="badge">Application</span>
+                                <span class="badge">Manufacturing</span>
+                                <span class="badge">Website</span>
+                                <span class="badge">Work</span>
+                            </div>
+                            <button
+                                type="button"
+                                class="project-detail-btn"
+                                data-bs-toggle="modal"
+                                data-bs-target="#projectDetailModal"
+                                data-project="work2">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 7: Work 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <button
+                            type="button"
+                            class="project-image image-preview-btn"
+                            data-image="img/projects/pro7.jpg"
+                            data-title="Website SIK(Sahabat Inti Korpora)"
+                            aria-label="Preview SIK(Sahabat Inti Korpora)">
+                            <img
+                                src="img/projects/pro7.jpg"
+                                alt="Website SIK(Sahabat Inti Korpora)"
+                                loading="lazy">
+                            <span class="zoom-overlay">
+                                <i class="bi bi-zoom-in"></i>
+                            </span>
+                        </button>
+
+                        <div class="project-card-body">
+                            <h3>Website SIK (Sahabat Inti Korpora)</h3>
+                            <p>
+                                A website used for managing logistics data focused on heavy machinery logistics and domestic freight forwarding.
+                            </p>
+                            <div class="project-tags">
+                                <span class="badge">Website</span>
+                                <span class="badge">Application</span>
+                                <span class="badge">Logistics</span>
+                                <span class="badge">Administration</span>
+                                <span class="badge">Work</span>
+                            </div>
+                            <button
+                                type="button"
+                                class="project-detail-btn"
+                                data-bs-toggle="modal"
+                                data-bs-target="#projectDetailModal"
+                                data-project="work3">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PROJECT 8: Work 4 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <button
+                            type="button"
+                            class="project-image image-preview-btn"
+                            data-image="img/projects/pro8.jpg"
+                            data-title="Website FLL (Friendship Logistics Line)"
+                            aria-label="Preview FLL (Friendship Logistics Line)">
+                            <img
+                                src="img/projects/pro8.jpg"
+                                alt="Website FLL (Friendship Logistics Line)"
+                                loading="lazy">
+                            <span class="zoom-overlay">
+                                <i class="bi bi-zoom-in"></i>
+                            </span>
+                        </button>
+
+                        <div class="project-card-body">
+                            <h3>Website FLL (Friendship Logistics Line)</h3>
+                            <p>
+                                A website used for managing logistics data focused on import and export processes with cost effective, integrated logistics solutions.
+                            </p>
+                            <div class="project-tags">
+                                <span class="badge">Website</span>
+                                <span class="badge">Application</span>
+                                <span class="badge">Logistics</span>
+                                <span class="badge">Administration</span>
+                                <span class="badge">Work</span>
+                            </div>
+                            <button
+                                type="button"
+                                class="project-detail-btn"
+                                data-bs-toggle="modal"
+                                data-bs-target="#projectDetailModal"
+                                data-project="work4">
+                                View Details
+                                <i class="bi bi-arrow-right"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
-        <div class="row">
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/projects/pro.jpg" class="card-img-top" alt="projects 1" />
-              <div class="card-body">
-                <p class="card-text">Projek website desa yang di buat untuk keluarahan Cipameungpeuk kabupaten Sumedang, dengan menggunakan framework Opensid & Codeigniter.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/projects/pro2.jpg" class="card-img-top" alt="projects 2" />
-              <div class="card-body">
-                <p class="card-text">Seminar implementasi website desa kelurahan Cipameungpeuk kabupaten Sumedang.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/projects/pro1.jpg" class="card-img-top" alt="projects 3" />
-              <div class="card-body">
-                <p class="card-text">Projek perpustakaan digital atau e-learning STMIK Sumedang, dibuat menggunakan bahasa pemograman php.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/projects/pro3.jpg" class="card-img-top" alt="projects 3" />
-              <div class="card-body">
-                <p class="card-text">Projek pembuatan website marketplace untuk pemesanan jasa perbaikan elektronik di sumedang, dibuat dengan menggunakan framework codeigniter</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/projects/pro4.jpg" class="card-img-top" alt="projects 4" />
-              <div class="card-body">
-                <p class="card-text">Membuat website pencarian Movies dengan menggunakan bahasa pemograman HTML, JavaScript dan fitur Rest API</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/projects/pro5.jpg" class="card-img-top" alt="projects 5" />
-              <div class="card-body">
-                <p class="card-text">Projek pembuatan website prototype McDonal menggunakan fitur Rest-API dengan bahasa pemograman HTML dan JavaScript</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 mb-3">
-            <div class="card">
-              <img src="img/projects/pro6.jpg" class="card-img-top" alt="projects 6" />
-              <div class="card-body">
-                <p class="card-text">Membuat website SDM menggunakan framework laravel dengan fitur ajax, jquery, datatables.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-        <path
-          fill="#ffffff"
-          fill-opacity="1"
-          d="M0,128L80,154.7C160,181,320,235,480,229.3C640,224,800,160,960,117.3C1120,75,1280,53,1360,42.7L1440,32L1440,320L1360,320C1280,320,1120,320,960,320C800,320,640,320,480,320C320,320,160,320,80,320L0,320Z"
-        ></path>
-      </svg>
     </section>
 
-    <!-- end projects -->
+    <!-- ==========================================
+         6. SKILLS SECTION
+    =========================================== -->
 
-    <!-- Skils -->
-    <section id="skils">
-      <div class="container">
-        <div class="row text-center mb-5">
-          <div class="row">
-            <h2>Skils</h2>
-            <div class="row row-cols-2 row-cols-lg-4 g-2 g-lg-3">
-              <div class="col mb-5">
-                <p class="fst-italic fs-4">Windows</p>
-              </div>
-              <div class="col">
-                <p class="fst-italic fs-4">Ms.Office</p>
-              </div>
-              <div class="col">
-                <p class="fst-italic fs-4">Printers, Scanners.</p>
-              </div>
-              <div class="col">
-                <p class="fst-italic fs-4">Frontend Developer</p>
-              </div>
-              <div class="col">
-                <p class="fst-italic fs-4">Html, PHP, CSS</p>
-              </div>
-              <div class="col">
-                <p class="fst-italic fs-4">JavaScript, Bootstrap</p>
-              </div>
-              <div class="col">
-                <p class="fst-italic fs-4">Laravel, Codeigniter</p>
-              </div>
-              <div class="col">
-                <p class="fst-italic fs-4">Database, Sql, Mysql</p>
-              </div>
+    <section id="skills">
+        <div class="container">
+            <div class="section-heading">
+                <span class="section-subtitle">
+                    My Expertise
+                </span>
+                <h2>Technical Skills</h2>
+                <p>
+                    Technologies and tools I have experience
+                    working with.
+                </p>
             </div>
-          </div>
+
+            <div class="row g-4">
+                <!-- PHP -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-filetype-php"></i>
+                        <h3>PHP</h3>
+                    </div>
+                </div>
+
+                <!-- LARAVEL -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-code-square"></i>
+                        <h3>Laravel</h3>
+                    </div>
+                </div>
+
+                <!-- CODEIGNITER -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-code-slash"></i>
+                        <h3>CodeIgniter</h3>
+                    </div>
+                </div>
+
+                <!-- JAVASCRIPT -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-filetype-js"></i>
+                        <h3>JavaScript</h3>
+                    </div>
+                </div>
+
+                <!-- HTML -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-filetype-html"></i>
+                        <h3>HTML5</h3>
+                    </div>
+                </div>
+
+                <!-- CSS -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-filetype-css"></i>
+                        <h3>CSS3</h3>
+                    </div>
+                </div>
+
+                <!-- MYSQL -->
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-database"></i>
+                        <h3>MySQL</h3>
+                    </div>
+                </div>
+
+                <!-- SQL SERVER -->
+
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-server"></i>
+                        <h3>SQL Server</h3>
+                    </div>
+                </div>
+
+                <!-- GIT -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-git"></i>
+                        <h3>Git</h3>
+                    </div>
+                </div>
+
+                <!-- BOOTSTRAP -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-bootstrap"></i>
+                        <h3>Bootstrap</h3>
+                    </div>
+                </div>
+
+                <!-- AJAX -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-arrow-repeat"></i>
+                        <h3>AJAX</h3>
+                    </div>
+                </div>
+
+                <!-- REST API -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-cloud-arrow-down"></i>
+                        <h3>REST API</h3>
+                    </div>
+                </div>
+
+                <!-- ReactJS -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-filetype-jsx"></i>
+                        <h3>ReactJS</h3>
+                    </div>
+                </div>
+
+                <!-- Python -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-filetype-py"></i>
+                        <h3>Python</h3>
+                    </div>
+                </div>
+
+                <!-- Fullstack Developer -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-code-slash"></i>
+                        <h3>Fullstack Developer</h3>
+                    </div>
+                </div>
+
+                <!-- Visual Studio Code -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-code-square"></i>
+                        <h3>Visual Studio Code</h3>
+                    </div>
+                </div>
+
+                <!-- Visual Studio 2022 -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-window"></i>
+                        <h3>Visual Studio 2022</h3>
+                    </div>
+                </div>
+
+                <!-- React Native -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-phone"></i>
+                        <h3>React Native</h3>
+                    </div>
+                </div>
+
+                <!-- Laragon -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-server"></i>
+                        <h3>Laragon</h3>
+                    </div>
+                </div>
+
+                <!-- PostgreSQL -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-database"></i>
+                        <h3>PostgreSQL</h3>
+                    </div>
+                </div>
+
+                <!-- Microsoft Office -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-file-earmark-spreadsheet"></i>
+                        <h3>Microsoft Office</h3>
+                    </div>
+                </div>
+
+                <!-- .NET -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-braces"></i>
+                        <h3>.NET</h3>
+                    </div>
+                </div>
+
+                <!-- GitHub -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-github"></i>
+                        <h3>GitHub</h3>
+                    </div>
+                </div>
+
+                <!-- PowerShell / CMD -->
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="skill-card">
+                        <i class="bi bi-terminal"></i>
+                        <h3>PowerShell / CMD</h3>
+                    </div>
+                </div>
+                
+            </div>
         </div>
-      </div>
-      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#0d6efd" fill-opacity="1" d="M0,128L0,288L720,288L720,288L1440,288L1440,320L720,320L720,320L0,320L0,320Z"></path></svg>
     </section>
 
-    <!-- end skils -->
+    <!-- ==========================================
+         7. CONTACT SECTION
+    =========================================== -->
 
-    <!-- footer -->
-    <footer class="bg-primary text-white text-center pb-5">
-      <p>Created by <a href="https://www.linkedin.com/in/andigunturmario/" class="text-white fw-bold">Andi Guntur Mario</a></p>
+    <section id="contact">
+        <div class="container">
+            <div class="contact-box">
+                <span class="section-subtitle">
+                    Get In Touch
+                </span>
+                <h2>Let's Work Together</h2>
+                <p>
+                    Have a project, opportunity, or just want to connect?
+                    Feel free to reach out to me.
+                </p>
+                <div class="contact-links">
+                    <a href="mailto:andigunturmario@gmail.com">
+                        <i class="bi bi-envelope-fill"></i>
+                        Email Me
+                    </a>
+                    <a
+                        href="https://www.linkedin.com/in/andigunturmario/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        <i class="bi bi-linkedin"></i>
+                        LinkedIn
+                    </a>
+
+                    <a
+                        href="https://github.com/"
+                        target="_blank"
+                        rel="noopener noreferrer">
+                        <i class="bi bi-github"></i>
+                        GitHub
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         8. FOOTER
+    =========================================== -->
+
+    <footer>
+        <div class="container">
+            <p>
+                &copy; <span id="currentYear"></span>
+                Andi Guntur Mario.
+                All Rights Reserved.
+            </p>
+        </div>
     </footer>
 
-    <!-- end footer -->
+    <!-- ==========================================
+         9. IMAGE PREVIEW MODAL
+    =========================================== -->
 
-    <!-- Optional JavaScript; choose one of the two! -->
+    <div
+        class="modal fade"
+        id="imageModal"
+        tabindex="-1"
+        aria-labelledby="imageModalLabel"
+        aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-xl">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5
+                        class="modal-title"
+                        id="imageModalLabel">
+                        Image Preview
+                    </h5>
+                    <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                    </button>
+                </div>
 
-    <!-- Option 1: Bootstrap Bundle with Popper -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ka7Sk0Gln4gmtz2MlQnikT1wXgYsOg+OMhuP+IlRH9sENBO0LRn5q+8nbTov4+1p" crossorigin="anonymous"></script>
+                <div class="modal-body p-2">
+                    <img
+                        src=""
+                        id="modalImage"
+                        class="img-fluid"
+                        alt="Image Preview">
+                </div>
+            </div>
+        </div>
+    </div>
 
-    <!-- Option 2: Separate Popper and Bootstrap JS -->
-    <!--
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.10.2/dist/umd/popper.min.js" integrity="sha384-7+zCNj/IqJ95wo16oMtfsKbZ9ccEh31eOz1HGyDuCQ6wgnyJNSYdrPa03rtR1zdB" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.min.js" integrity="sha384-QJHtvGhmr9XOIpI6YVutG+2QOK9T+ZnN4kzFN1RtK3zEFEIsxhlmWl5/YESvpZ13" crossorigin="anonymous"></script>
-    -->
-  </body>
+    <!-- ==========================================
+         10. PROJECT DETAIL MODAL
+    =========================================== -->
+
+    <div
+        class="modal fade"
+        id="projectDetailModal"
+        tabindex="-1"
+        aria-labelledby="projectDetailTitle"
+        aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable">
+            <div class="modal-content">
+
+                <!-- Modal Header -->
+                <div class="modal-header">
+                    <h5
+                        class="modal-title"
+                        id="projectDetailTitle">
+                        Project Details
+                    </h5>
+
+                    <button
+                        type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal"
+                        aria-label="Close">
+                    </button>
+                </div>
+
+                <!-- Modal Body -->
+                <div class="modal-body">
+
+                    <!-- Project Gallery -->
+                    <div
+                        id="projectGallery"
+                        class="project-gallery mb-4">
+                    </div>
+
+                    <!-- Project Description -->
+                    <div class="mb-4">
+                        <h6>Project Description</h6>
+                        <p id="projectDetailDescription">
+                            Project description will appear here.
+                        </p>
+                    </div>
+
+                    <!-- Technologies -->
+                    <div class="mb-4">
+                        <h6>Technologies Used</h6>
+                        <div id="projectDetailTechnologies">
+                        </div>
+                    </div>
+
+                    <!-- My Role -->
+                    <div>
+                        <h6>My Role</h6>
+                        <p id="projectDetailRole">
+                            Web Developer
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Modal Footer -->
+                <div class="modal-footer">
+                    <button
+                        type="button"
+                        class="btn btn-secondary"
+                        data-bs-dismiss="modal">
+                        Close
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================
+         11. BOOTSTRAP JAVASCRIPT
+    =========================================== -->
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- ==========================================
+         12. CUSTOM JAVASCRIPT
+    =========================================== -->
+    <script src="script.js"></script>
+
+</body>
 </html>
